@@ -1,0 +1,17 @@
+diff --git a/configure.in b/configure.in
+index 0523fcc..4d4552b 100644
+--- a/configure.in
++++ b/configure.in
+@@ -33,9 +33,9 @@ build_macosx_bundle=no
+ build_simple_bundle=no
+ unix_scoredir=yes
+ DATADIR='$(datadir)/kobo-deluxe'
+-SCOREDIR='$(sharedstatedir)/kobo-deluxe/scores'
+-CONFIGDIR='HOME>>'
+-CONFIGFILE='.kobodlrc'
++SCOREDIR='/var/data'
++CONFIGDIR='/var/config'
++CONFIGFILE='kobodlrc'
+ EXEFILE=kobodl
+ case "$target_os" in
+ 	linux*)
