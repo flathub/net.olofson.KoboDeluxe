@@ -24,8 +24,7 @@
         "*.a"
     ],
     "modules": [
-        "shared-modules/glu/glu-9.json",
-        "shared-modules/SDL/SDL-1.2.15.json",
+        "shared-modules/SDL/sdl12-compat.json",
         "shared-modules/SDL/SDL_image-1.2.12.json",
         {
             "name": "kobodeluxe",
@@ -57,7 +56,8 @@
                 {
                     "type": "patch",
                     "paths": [
-                        "patches/kobodeluxe-default-fullscreen.patch"
+                        "patches/kobodeluxe-default-fullscreen.patch",
+                        "patches/kobodeluxe-flatpak-dirs.patch"
                     ]
                 },
                 {
